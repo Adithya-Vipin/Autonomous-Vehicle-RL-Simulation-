@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+
+# Junk files
+*.txt.py
+New Text Document.txt
+behavior_agent.py.txt
+route_navigation_demo_safe.py.txt
+
+# Temp data files
+src/data/_placeholder_temp.jpg
+src/data/_tmp.jpg
+
+# Large model weights (not part of RL project)
+*.pt
+*.h5
+*.pkl
+
+# Virtual environments
+carla_env/
+venv/
+.env/
+
+# MLflow / training run artifacts
+runs/
+mlruns/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
